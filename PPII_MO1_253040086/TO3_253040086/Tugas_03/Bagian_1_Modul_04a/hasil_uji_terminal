@@ -1,0 +1,7 @@
+TUGAS 03 BAGIAN 1: DATA BARANG
+
+Cari A-14: LULUS | harapan=0 | aktual=0
+Cari a-03 (beda kapital): LULUS | harapan=-1 | aktual=-1
+Cari A-03 setelah slot null: LULUS | harapan=2 | aktual=2
+Cari A-21: LULUS | harapan=2 | aktual=2
+Cari A-99 (hilang): LULUS | harapan=-1 | aktual=-1

@@ -1,0 +1,21 @@
+Data awal: [Record 31(31), Adaptor A(17),
+Record 42(42), Record 25(25), Adaptor B(17)]
+
+Setelah insertion: [Adaptor A(17), Adaptor B(17),
+Record 25(25), Record 31(31), Record 42(42)]
+
+Biaya sorting terpisah: 9 pembandingan ID
+
+A01 target 31 | Linear 3/4 | Biner 3/2
+A02 target 30 | Linear -1/5 | Biner -1/2
+A03 target 42 | Linear 4/5 | Biner 4/3
+A04 target 17 | Linear 0/1 | Biner 0/2
+
+A05 target 42 | Linear -1/0 | Biner -1/0
+A06 target 25 | Linear 0/1 | Biner 0/1
+A07 target 24 | Linear -1/1 | Biner -1/1
+
+A08 setelah insertion: [A(17), B(17), C(17)]
+A08 target 17 | Linear 0/1 | Biner 1/1
+
+Biaya sorting A08: 2

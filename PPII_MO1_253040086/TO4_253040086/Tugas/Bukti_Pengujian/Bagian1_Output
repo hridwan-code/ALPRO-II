@@ -1,0 +1,8 @@
+Data awal: 24A, 16B, 24C, 12D
+Hasil insertion: 12D, 16B, 24A, 24C
+Hasil selection: 12D, 16B, 24C, 24A
+Target 16 -> ditemukan pada indeks 1
+Target 20 -> tidak ditemukan
+Target 24 -> ditemukan pada indeks 2
+Uji array kosong: -1
+Uji satu elemen: 0

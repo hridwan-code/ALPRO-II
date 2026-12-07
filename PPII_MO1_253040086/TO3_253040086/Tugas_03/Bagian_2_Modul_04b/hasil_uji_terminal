@@ -1,0 +1,10 @@
+TUGAS 03 BAGIAN 2: DELAPAN UJI A2
+
+A01 - B-12: LULUS | harapan=0 | aktual=0
+A02 - B-07 duplikat: LULUS | harapan=1 | aktual=1
+A03 - B-99 hilang: LULUS | harapan=-1 | aktual=-1
+A04 - array kosong: LULUS | harapan=-1 | aktual=-1
+A05 - B-25 setelah null: LULUS | harapan=3 | aktual=3
+A06 - b-07 beda kapital: LULUS | harapan=-1 | aktual=-1
+A07 - array null: LULUS | aktual=IllegalArgumentException
+A08 - target null: LULUS | aktual=IllegalArgumentException
